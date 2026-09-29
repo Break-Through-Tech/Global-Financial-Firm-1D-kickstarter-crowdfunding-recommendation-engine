@@ -10,7 +10,7 @@
 |------------------|---------------|--------------------------------------------------------------------------|
 | Michelle Lin   | @michelllinstar | Data exploration, visualization, overall project coordination            |
 | Hazera Sarker | @    | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Nitya Vobugari    | @ | Data preprocessing, feature engineering, data validation                 |
+| Nitya Vobugari    | @nityavobugari18 | Data preprocessing, feature engineering, data validation                 |
 
 
 ---
