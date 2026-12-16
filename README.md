@@ -66,12 +66,16 @@ Run each code cell in order to clean the data, create graphs, train the models, 
 
 ### Repository Files
 
-| File | Description |
+| File or Folder | Description |
 | --- | --- |
 | `README.md` | Explains the project and its results. |
-| `BTTSS1D.ipynb` | Contains the project code, data analysis, model training, and results. |
+| `data/` | Contains project data files. |
+| `notebooks/` | Contains the project code, data analysis, and machine learning models. |
+| `images/` | Contains graphs used in the README. |
+| `teamwork/` | Contains project planning and team documents. |
+| `requirements.txt` | Lists the Python libraries needed to run the project. |
 | `Challenge-Project-Overview.md` | Contains the original project challenge. |
-| `Project-Brief-and-Workplan.md` | Contains the original project plan and goals. |
+| `Getting-Started-for-Fellows.md` | Provides instructions for getting started with the project. |
 
 ---
 
